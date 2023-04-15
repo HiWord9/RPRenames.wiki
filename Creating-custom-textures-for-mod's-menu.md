@@ -37,3 +37,4 @@ rename_menu 256x166
 
 # 3. Finish
 If all steps were followed correctly the rp should work in game!
+Put the folder of ur rp of ur pr's zip file in .minecraft/resourcepacks or drag it into the game's window on pack selection screen.
