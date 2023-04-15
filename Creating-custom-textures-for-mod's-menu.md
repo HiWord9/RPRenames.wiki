@@ -6,8 +6,7 @@ There is an example of custom rp for RP Renames: it is interpretation of "Maffhe
 [Maffhew's Excalibur RPR.zip](https://github.com/HiWord9/RPRenames-fabric/files/11237919/Maffhew.s.Excalibur.RPR.zip)
 
 
-### There i will tell u how to make ur own resource pack for RP Renames menu and button.
-### It is very simple, but requiring knowing some special moments.
+# There i will tell u how to make ur own resource pack for RP Renames menu and button. It is very simple, but requiring knowing some special moments.
 # Guide's plan:
 1. Get prepared (make dirs)
 2. To draw textures
