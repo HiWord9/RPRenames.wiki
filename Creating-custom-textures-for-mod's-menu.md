@@ -26,9 +26,9 @@ There is an example of custom rp for RP Renames: it is interpretation of "Maffhe
 
 rename_button 20x100
 
-![g2](https://user-images.githubusercontent.com/46609661/232173650-528e0e4b-c304-437d-b9f0-08642560c4de.png)
+![g2 2](https://user-images.githubusercontent.com/46609661/234130215-1ed0e068-ce0d-4fa5-9bc3-f2afc68fe510.png)
 
-rename_menu 256x166
+rename_menu 256x206
 
 * CITs avaible texture appears if there are renames for current item, No CITs avaible appears when the are no renames.
 * Hovered variants are shows when the cursor is in this button's area.
