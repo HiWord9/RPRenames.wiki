@@ -3,7 +3,7 @@
 Basicaly, there are some rps included in mod, they are marked with "(build-in)" and "rprenames" in pack selection menu, like "vanillish" and "default_dark_mode" interpretations.
 
 There is an example of custom rp for RP Renames: it is interpretation of "Maffhew's Excalibur" resource pack for RP Renames menu made by @GrandPappyJay. U can take a look of how exactly textures should be storen. U also cen even use this example as prepared skelet of ur rp and u just change its name, "pack.mcmeta" and, ofc, texture files.
-[Maffhew's Excalibur RPR.zip](https://github.com/HiWord9/RPRenames-fabric/files/11237919/Maffhew.s.Excalibur.RPR.zip)
+[Maffhew's Excalibur.zip](https://github.com/HiWord9/RPRenames-fabric/files/11327099/Maffhew.s.Excalibur.zip)
 
 
 # There i will tell u how to make ur own resource pack for RP Renames menu and button. It is very simple, but requiring knowing some special moments.
