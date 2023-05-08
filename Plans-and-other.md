@@ -1,5 +1,5 @@
 # In plans:
-* **[Under review]** Upload mod on modrinth
+* **[+]** Upload mod on modrinth
 * **[+]** Add ability to see every mob-remodel by renaming it with name tag, it should be shown when the name tag is in anvil's slot
 * **[+]** Make a button that will toggle config-creating mode
 * Create the entire overview for literaly every rename
