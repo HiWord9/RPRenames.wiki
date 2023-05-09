@@ -4,5 +4,6 @@
 * **[+]** Make a button that will toggle config-creating mode
 * Create the entire overview for literaly every rename
 * Add a new tab with every item from inventory
+* Add the abbility to open menu in full screen mode. Not actually full screen, just make it bigger to see more than 5 renames at a time
 
 U can tell me ur ideas for this mod in issues tab!
