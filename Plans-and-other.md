@@ -5,10 +5,10 @@
 * Create the entire overview for literaly every rename
 * Add a new tab with every item from inventory
 * Add the abbility to open menu in full screen mode. Not actually full screen, just make it bigger to see more than 5 renames at a time
-* Make it works with server rp
+* **[WIP]** Make it works with server rp
 * **[WIP]** Add settings to mod menu:
 > 1. **[WIP]** to change positions of some buttons as checkbox on pack screen and "add to favorite"
-> 2. to manage configs by hand
+> 2. **[WIP]** to manage configs by hand
 > 3. other stuff for better usage xp idk
 
 U can tell me ur ideas for this mod in issues tab!
