@@ -10,5 +10,6 @@
 > 1. **[+]** to change positions of some buttons as checkbox on pack screen and "add to favorite"
 > 2. **[+]** to manage configs by hand
 > 3. **[+]** other stuff for better usage xp idk
+* Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
 
 U can tell me ur ideas for this mod in issues tab!
