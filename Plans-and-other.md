@@ -13,3 +13,5 @@
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
 
 U can tell me ur ideas for this mod in issues tab!
+
+_**For now work on mod is stoped for next few weeks.**_
