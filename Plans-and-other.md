@@ -11,6 +11,7 @@
 > 2. **[+]** to manage configs by hand
 > 3. **[+]** other stuff for better usage xp idk
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
+* To fix CEM mob names and make it better in some way idk
 
 U can tell me ur ideas for this mod in issues tab!
 
