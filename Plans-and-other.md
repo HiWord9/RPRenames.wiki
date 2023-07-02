@@ -4,7 +4,8 @@
 * **[+]** Make a button that will toggle config-creating mode
 * Create the entire overview for literaly every rename
 * **[WIP]** Add a new tab with every item from inventory
-* Add the abbility to open menu in full screen mode. Not actually full screen, just make it bigger to see more than 5 renames at a time
+* Add the abbility to open menu in full screen mode. Not actually full screen, just make it bigger to see more than 5 renames at a time 
+  **OR** make a grid mode
 * **[+]** Make it works with server rp
 * **[+]** Add settings to mod menu:
 > 1. **[+]** to change positions of some buttons as checkbox on pack screen and "add to favorite"
