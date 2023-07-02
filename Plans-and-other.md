@@ -3,7 +3,7 @@
 * **[+]** Add ability to see every mob-remodel by renaming it with name tag, it should be shown when the name tag is in anvil's slot
 * **[+]** Make a button that will toggle config-creating mode
 * Create the entire overview for literaly every rename
-* **[WIP]** Add a new tab with every item from inventory
+* **[+]** Add a new tab with every item from inventory
 * Add the abbility to open menu in full screen mode. Not actually full screen, just make it bigger to see more than 5 renames at a time 
   **OR** make a grid mode
 * **[+]** Make it works with server rp
@@ -14,7 +14,7 @@
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
 * To fix CEM mob names and make it better in some way idk
 * Update search features
-> 1. case (non)sentivity
+> 1. [+-] case (non)sentivity
 > 2. goto page
 > 3. to search by advancment info
 
