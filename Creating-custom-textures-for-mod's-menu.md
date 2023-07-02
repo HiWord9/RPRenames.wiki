@@ -1,3 +1,5 @@
+# OUTDATED ! NOT WORKING FOR <0.5.0
+
 # Custom textures for RPR's menu
 
 Basicaly, there are some rps included in mod, they are marked with "(build-in)" and "rprenames" in pack selection menu, like "vanillish" and "default_dark_mode" interpretations.
