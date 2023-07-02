@@ -17,5 +17,6 @@
 > 1. [+-] case (non)sentivity
 > 2. goto page
 > 3. to search by advancment info
+* Recreate config storing system
 
 U can tell me ur ideas for this mod in issues tab!
