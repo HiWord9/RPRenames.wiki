@@ -18,6 +18,6 @@
 > 2. goto page
 > 3. to search by advancment info
 * Recreate config storing system
-* To make a bigger item's preview in tooltip
+* **[WIP]** To make a bigger item's preview in tooltip
 
 U can tell me ur ideas for this mod in issues tab!
