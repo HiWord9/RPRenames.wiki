@@ -12,7 +12,7 @@
 > 2. **[+]** to manage configs by hand
 > 3. **[+]** other stuff for better usage xp idk
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
-* To fix CEM mob names and make it better in some way idk
+* **[WIP]** To fix CEM mob names and make it better in some way idk
 * Update search features
 > 1. [+-] case (non)sentivity
 > 2. goto page
