@@ -12,12 +12,12 @@
 > 2. **[+]** to manage configs by hand
 > 3. **[+]** other stuff for better usage xp idk
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
-* **[WIP]** To fix CEM mob names and make it better in some way idk
+* **[+]** To fix CEM mob names and make it better in some way idk
 * Update search features
 > 1. [+-] case (non)sentivity
 > 2. goto page
 > 3. to search by advancment info
 * Recreate config storing system
-* **[WIP]** To make a bigger item's preview in tooltip
+* **[+]** To make a bigger item's preview in tooltip
 
 U can tell me ur ideas for this mod in issues tab!
