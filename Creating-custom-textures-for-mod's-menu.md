@@ -1,4 +1,4 @@
-# OUTDATED ! NOT WORKING FOR <0.5.0
+# OUTDATED ! NOT WORKING FOR >=0.5.0
 
 # Custom textures for RPR's menu
 
