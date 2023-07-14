@@ -19,5 +19,8 @@
 > 3. to search by advancment info
 * Recreate config storing system
 * **[+]** To make a bigger item's preview in tooltip
+* Creative Tab with all Renamed items
+* Commad to view all information about Rename /rprenames info
+* Global Tab
 
 U can tell me ur ideas for this mod in issues tab!
