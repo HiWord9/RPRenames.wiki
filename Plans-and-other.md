@@ -11,9 +11,9 @@
 > 1. **[+]** to change positions of some buttons as checkbox on pack screen and "add to favorite"
 > 2. **[+]** to manage configs by hand
 > 3. **[+]** other stuff for better usage xp idk
-* Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
+* **[WIP]** Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
 * **[+]** To fix CEM mob names and make it better in some way idk
-* Update search features
+* **[WIP]** Update search features
 > 1. **[WIP]** case (non)sentivity
 > 2. goto page
 > 3. **[WIP]** to search by advancment info
