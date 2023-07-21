@@ -14,13 +14,13 @@
 * Ability to see some advancment stuff like name of rp this renames came from and mb some special cit properties
 * **[+]** To fix CEM mob names and make it better in some way idk
 * Update search features
-> 1. [+-] case (non)sentivity
+> 1. **[WIP]** case (non)sentivity
 > 2. goto page
-> 3. to search by advancment info
+> 3. **[WIP]** to search by advancment info
 * **[WIP]** Recreate config storing system
 * **[+]** To make a bigger item's preview in tooltip
 * Creative Tab with all Renamed items
-* Commad to view all information about Rename /rprenames info
+* **[WIP]** Commad to view all information about Rename /rprenames info
 * Global Tab
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
 
