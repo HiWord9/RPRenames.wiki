@@ -21,7 +21,7 @@
 * **[+]** To make a bigger item's preview in tooltip
 * Creative Tab with all Renamed items
 * **[WIP]** Commad to view all information about Rename /rprenames info
-* Global Tab
+* **[WIP]** Global Tab
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
 
 U can tell me ur ideas for this mod in issues tab!
