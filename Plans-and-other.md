@@ -23,5 +23,6 @@
 * **[WIP]** Commad to view all information about Rename /rprenames info
 * **[WIP]** Global Tab
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
+* Port mod on forge
 
 U can tell me ur ideas for this mod in issues tab!
