@@ -25,5 +25,6 @@
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
 * Port mod on forge
 * **[?]** To make a wardrobe that will contain player preview but with presets with multiple renames
+* Add a pack for High Contrast Minecraft
 
-U can tell me ur ideas for this mod in issues tab!
+U can tell me ur ideas for this mod in issues tab or in discord 
