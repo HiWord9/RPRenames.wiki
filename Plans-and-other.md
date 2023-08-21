@@ -26,5 +26,6 @@
 * Port mod on forge
 * **[?]** To make a wardrobe that will contain player preview but with presets with multiple renames
 * Add a pack for High Contrast Minecraft
+* Add replication of armor slots in anvil
 
 U can tell me ur ideas for this mod in issues tab or in discord 
