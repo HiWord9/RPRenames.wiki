@@ -28,5 +28,5 @@
 * Add a pack for High Contrast Minecraft
 * Add replication of armor slots in anvil
 * **[WIP]** Add a ghost craft with red-highlighted slots in anvil if something is mising as enchantment or item if selected tab is global
-
+* Move configs to operative memory instead of config/rprenames folder
 U can tell me ur ideas for this mod in issues tab or in discord 
