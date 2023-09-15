@@ -29,4 +29,5 @@
 * Add replication of armor slots in anvil
 * **[WIP]** Add a ghost craft with red-highlighted slots in anvil if something is mising as enchantment or item if selected tab is global
 * **[WIP]** Move configs to operative memory instead of config/rprenames folder
+* Add support for non-minecraft items
 U can tell me ur ideas for this mod in issues tab or in discord 
