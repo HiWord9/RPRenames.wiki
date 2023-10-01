@@ -17,6 +17,7 @@
 > 1. **[WIP]** case (non)sentivity
 > 2. goto page
 > 3. **[WIP]** to search by advancment info
+> 4. **[WIP]** go to the last / first page by holding shift on pressing page buttons
 * **[WIP]** Recreate config storing system
 * **[+]** To make a bigger item's preview in tooltip
 * Creative Tab with all Renamed items
