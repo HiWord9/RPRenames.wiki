@@ -26,7 +26,7 @@
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
 * Port mod on forge
 * **[?]** To make a wardrobe that will contain player preview but with presets with multiple renames
-* Add a pack for High Contrast Minecraft
+* **[WIP]** Add a pack for High Contrast Minecraft
 * Add replication of armor slots in anvil
 * **[WIP]** Add a ghost craft with red-highlighted slots in anvil if something is mising as enchantment or item if selected tab is global
 * **[WIP]** Move configs to operative memory instead of config/rprenames folder
