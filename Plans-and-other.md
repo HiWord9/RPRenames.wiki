@@ -24,7 +24,7 @@
 * **[WIP]** Commad to view all information about Rename /rprenames info
 * **[WIP]** Global Tab
 * An option to replace spawn egg icons with a tiny mob's model for cem renames
-* Port mod on forge
+* Port mod to forge
 * **[?]** To make a wardrobe that will contain player preview but with presets with multiple renames
 * **[WIP]** Add a pack for High Contrast Minecraft
 * Add replication of armor slots in anvil
