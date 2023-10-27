@@ -32,5 +32,6 @@
 * **[+]** Move configs to operative memory instead of config/rprenames folder
 * **[+]** Add support for non-minecraft items
 * **[+]** Add an option to change in which direction the preview will be shown: bottom, left, top
+* Ability to add custom decription that will be shown in Rename's tooltip via "description=" parametr in rename's properties file
 
 ### U can tell me ur ideas for this mod in issues tab or in discord 
